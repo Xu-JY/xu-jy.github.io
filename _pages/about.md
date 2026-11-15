@@ -66,6 +66,8 @@ Please check my [CV here](/files/CV_Jianyu_XU_202508.pdf) for more details.
 
 # News and Events
 
+Nov 2026. &nbsp; &nbsp; &nbsp; &nbsp; Glad to be selected for [Google’s Antigravity Researcher Access Program](https://antigravity.google/use-cases/science/)!
+
 Sep 2026. &nbsp; &nbsp; &nbsp; &nbsp; Our manyscripts ["When Is Coarse Supervision Worth It? Cost-Aware Learning under Unknown Aggregation."](https://arxiv.org/abs/2609.36704) and ["When should Agents Build Reusable Tools?"](http://dx.doi.org/10.2139/ssrn.7545498) are posted on ArXiv and SSRN, respectively. These works serve as preliminary milestones of my studies in resource-aware machine learning and decision making.
 
 Sep 2026. &nbsp; &nbsp; &nbsp; &nbsp; Our paper ["Optimal Contextual Pricing under Agnostic Non-Lipschitz Demand"](https://arxiv.org/abs/2605.05609) is accepted at *NeurIPS 2026*. This result finally closes the long-existing regret gap of feature-based dynamic pricing with linear & noisy valuation. Thanks to Yu-Xiang!
