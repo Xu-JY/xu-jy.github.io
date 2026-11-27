@@ -41,18 +41,14 @@ author_profile: true
 -->
 ## Services
 
-### Conference Program Committee
+### Conference Area Chairs, Session Chairs, Senior Program Committee
 
-&nbsp; &nbsp; *NeurIPS* 2026, Area Chair
-
-&nbsp; &nbsp; *ICML* 2025, Area Chair
-
-&nbsp; &nbsp; *NeurIPS* 2022, Oral Session Chair
+&nbsp; &nbsp; *NeurIPS* (2022 \& 2026-), *ICML* (2025-), *AISTATS* (2027-).
 
 ### Journal Reviewers
 
-&nbsp; &nbsp; *Management Science* (2022-), *JASA* (2025-), *JMLR* (2025-), *Math-OR* (2025-).
+&nbsp; &nbsp; *Management Science* (2022-), *JASA* (2025-), *JMLR* (2025-), *Math-OR* (2025-), *Operations Research* (2026-).
 
 ### Conference Reviewers
 
-&nbsp; &nbsp; *AISTATS* (2022-), *NeurIPS* (2021-), *ICML* (2022-), *ICLR* (2023-).
+&nbsp; &nbsp; *NeurIPS* (2021-), *AISTATS* (2022-), *ICML* (2022-), *ICLR* (2023-), *ML4H* (2026-).
