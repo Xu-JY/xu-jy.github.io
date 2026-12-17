@@ -11,13 +11,9 @@ author_profile: true
 
 ## Preprints and Working Papers
 
-### When should Agents Build Reusable Tools? ([link](http://dx.doi.org/10.2139/ssrn.7545498)) <br />
+### When should Agents Build Reusable Tools? ([link](https://arxiv.org/abs/2612.17463)) <br />
 **Jianyu Xu**, Bryan Wilder, Aarti Singh. <br />
-SSRN 7545498
-
-### When Is Coarse Supervision Worth It? Cost-Aware Learning under Unknown Aggregation. ([link](https://arxiv.org/abs/2609.36704)) <br />
-**Jianyu Xu**, Smriti Jha, Aarti Singh, Bryan Wilder. <br />
-arXiv: 2609.36704
+arXiv: 2612.17463
 
 ### Online Pricing and Allocation with Demand Learning and Fulfillment Cost. ([link](https://arxiv.org/abs/2501.18049)) <br />
 **Jianyu Xu**, Xuan Wang, Yu-Xiang Wang, Jiashuo Jiang. <br />
@@ -50,6 +46,10 @@ arXiv: 2310.06140
 
 -->
 ## Conference Publications
+
+### When Is Coarse Supervision Worth It? Cost-Aware Learning under Unknown Aggregation. ([link](https://arxiv.org/abs/2609.36704)) <br />
+**Jianyu Xu**, Smriti Jha, Aarti Singh, Bryan Wilder. <br />
+in *ICLR 2027*.
 
 ### MATRI: Building and Evaluating a Safety-Aware Multilingual Maternal Health Assistant. ([link](https://arxiv.org/abs/2603.13168)) <br />
 Smriti Jha, Vidhi Jain, **Jianyu Xu**, Grace Liu, Sowmya Ramesh, Jitender Nagpal, Grechen Chapman, Benjamin Bellows, Siddhartha Goyal, Aarti Singh, and Bryan Wilder. <br />
